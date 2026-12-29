@@ -2,3 +2,8 @@
 *
 # Except this file
 !.gitignore
+# and the modules which are part of this repository
+!/anonymous-posts/
+!/anonymous-posts/**
+/anonymous-posts/tests/codeception/_output/
+/anonymous-posts/tests/codeception/_support/_generated/

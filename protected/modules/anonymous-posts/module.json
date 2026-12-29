@@ -1,0 +1,11 @@
+{
+    "id": "anonymous-posts",
+    "version": "1.0.0",
+    "name": "Anonymous Posts",
+    "description": "Lets members post and comment anonymously in spaces which allow it. System administrators can look up an author, and every lookup is logged.",
+    "keywords": ["anonymous", "post", "comment", "privacy"],
+    "humhub": {
+        "minVersion": "1.19"
+    },
+    "licence": "AGPL-3.0-or-later"
+}
